@@ -1,0 +1,10 @@
+.hero {
+  background: url('test_leaf.png') center/cover no-repeat;
+  height: 90vh;
+}
+.navbar-brand {
+  font-size: 1.4rem;
+}
+footer {
+  font-size: 0.9rem;
+}
